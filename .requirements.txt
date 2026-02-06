@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+lancedb
+sentence-transformers  # For the "Empathy" embeddings
+pydantic
